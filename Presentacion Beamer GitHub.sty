@@ -1,0 +1,97 @@
+\documentclass[11pt]{beamer}
+
+% --- Configuración de Idioma y Codificación ---
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+
+% --- Configuración de Colores (Azul Rey) ---
+\definecolor{RoyalBlue}{RGB}{0, 35, 102}
+\usecolortheme[named=RoyalBlue]{structure}
+\usetheme{Madrid} % Un tema limpio y profesional
+
+% --- Paquetes Adicionales ---
+\usepackage{listings} % Para mostrar comandos de código
+\usepackage{graphicx}
+
+% --- Información de la Presentación ---
+\title[GitHub para Ingenieros]{GitHub: Ecosistema de Desarrollo Colaborativo}
+\subtitle{Arquitectura, Flujos de Trabajo y Comandos Esenciales}
+\author{Presentacion Realizada por Jordan Breña}
+\date{\today}
+
+\begin{document}
+
+% Slide 1: Portada
+\frame{\titlepage}
+
+% Slide 2: ¿Qué es GitHub? (La Definición Formal)
+\begin{frame}{¿Qué es GitHub?}
+    \begin{block}{Definición Técnica}
+        GitHub es una plataforma de alojamiento basada en la nube que utiliza el sistema de control de versiones \textbf{Git}. Actúa como un servidor remoto donde se centraliza el código fuente.
+    \end{block}
+    
+    \vspace{0.3cm}
+    \textbf{Componentes Clave:}
+    \begin{itemize}
+        \item \textbf{Repositorio:} El contenedor del proyecto (código, historial y metadatos).
+        \item \textbf{Social Coding:} Facilita la revisión de código por pares (Code Review).
+        \item \textbf{CI/CD:} Integración de GitHub Actions para despliegue automatizado.
+    \end{itemize}
+\end{frame}
+
+% Slide 3: ¿Para qué se usa? (Casos de Uso)
+\begin{frame}{Propósitos y Casos de Uso}
+    \begin{itemize}
+        \item \textbf{Control de Versiones Distribuido:} Permite que múltiples ingenieros trabajen en el mismo archivo simultáneamente sin sobrescribir cambios.
+        \item \textbf{Gestión de Proyectos:} Uso de \textit{Issues} y \textit{Projects} (Kanban) para trazar requerimientos.
+        \item \textbf{Colaboración Open Source:} Es el estándar global para compartir software libre.
+        \item \textbf{Documentación:} Integración con archivos Markdown (README.md) y Wikis.
+    \end{itemize}
+\end{frame}
+
+% Slide 4: Comandos Principales I (Sincronización)
+\begin{frame}[fragile]{Comandos Esenciales: El Ciclo de Vida}
+    \begin{exampleblock}{Sincronización Inicial}
+        \begin{description}
+            \item[\texttt{git clone <url>}] Descarga una copia exacta de un repositorio remoto a tu máquina local.
+            \item[\texttt{git pull}] Trae los cambios del servidor y los fusiona directamente en tu rama actual.
+        \end{description}
+    \end{exampleblock}
+    
+    \begin{exampleblock}{Registro de Cambios}
+        \begin{description}
+            \item[\texttt{git add .}] Prepara los archivos (Staging Area) para ser incluidos en la próxima confirmación.
+            \item[\texttt{git commit -m "msj"}] Crea una captura instantánea (snapshot) de los cambios en el historial local.
+        \end{description}
+    \end{exampleblock}
+\end{frame}
+
+% Slide 5: Comandos Principales II (Ramas y Envío)
+\begin{frame}[fragile]{Comandos de Gestión de Estado}
+    \begin{description}
+        \item[\texttt{git branch <nombre>}] Crea una línea de tiempo paralela. Fundamental para desarrollar \textit{features} sin romper la rama principal (main/master).
+        \item[\texttt{git checkout -b <nombre>}] Cambia tu entorno de trabajo a una rama específica.
+        \item[\texttt{git push origin <rama>}] Sube tus commits locales al servidor remoto en GitHub.
+        \item[\texttt{git status}] Muestra el estado del árbol de trabajo (archivos modificados o sin trackear).
+    \end{description}
+\end{frame}
+
+% Slide 6: Funciones Avanzadas de GitHub
+\begin{frame}{Funciones de Colaboración de Alto Nivel}
+    \begin{enumerate}
+        \item \textbf{Pull Requests (PR):} La función reina. Es una solicitud formal para fusionar código, donde se discute la calidad y se ejecutan pruebas automáticas.
+        \item \textbf{Forking:} Crear una copia de un repositorio ajeno en tu propia cuenta para experimentar libremente.
+        \item \textbf{GitHub Actions:} Automatización de flujos (tests, builds, deploys) basados en eventos de Git.
+        \item \textbf{GitHub Pages:} Hosting estático para documentación de proyectos.
+    \end{enumerate}
+\end{frame}
+
+% Slide 7: Conclusión
+\begin{frame}{Conclusión para el Ingeniero Moderno}
+    \begin{quote}
+        "Git es la herramienta; GitHub es el ecosistema."
+    \end{quote}
+    Dominar estas herramientas no es opcional, es el cimiento de la ingeniería de software profesional en 2025.
+\end{frame}
+
+\end{document}
